@@ -15,10 +15,10 @@ Ho maturato esperienza nell'analisi di dati economici e sportivi, con particolar
 
 **Analisi dati e statistica**
 - R, Stata, MATLAB, Excel
-- SQL (livello base)
+- SQL
 - Statistica descrittiva ed econometria
 - Data cleaning e gestione di dataset
-- Analisi di correlazione e regressione
+- Modelli Statistici e Machine Learning Supervisionati
 
 **Visualizzazione e reporting**
 - R (ggplot2)
