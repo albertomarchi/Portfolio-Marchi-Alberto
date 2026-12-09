@@ -60,3 +60,23 @@ Gli assist da palla inattiva comprendono quelli derivanti da calci d'angolo, cal
 - `ggimage` – Integrazione dei loghi delle squadre.
 - `scales` – Formattazione delle scale e delle percentuali.
 - `writexl` – Esportazione dei dati.
+
+- ## Visualizzazioni
+
+### 1. Quota di gol da calcio piazzato – Serie A
+
+Confronto tra le squadre di Serie A sulla quota di gol segnati da palla inattiva rispetto al totale dei gol realizzati.
+
+![Quota gol da piazzato](figures/quota_gol_piazzati.png)
+
+### 2. Quota di assist da calcio piazzato – Serie A
+
+Analisi dell'incidenza degli assist derivanti da calci d'angolo, punizioni e rimesse laterali sul totale degli assist prodotti.
+
+![Quota assist da piazzato](figures/quota_assist_piazzati.png)
+
+### 3. Confronto tra i principali campionati europei
+
+Confronto della distribuzione della quota di gol da palla inattiva nei cinque principali campionati europei mediante boxplot.
+
+![Confronto campionati](figures/boxplot%20campionati.png)
