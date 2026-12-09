@@ -61,6 +61,14 @@ Attraverso indicatori normalizzati, correlazioni di Spearman e visualizzazioni s
 
 **[Visualizza il progetto](Football%20Analytics/)**
 
+### Analisi dei calci piazzati nei principali campionati europei
+
+Analisi statistica del contributo dei calci piazzati alla produzione offensiva delle squadre di Serie A e confronto tra i cinque principali campionati europei. Il progetto è stato sviluppato in R utilizzando dati WhoScored, attraverso la costruzione di indicatori di performance, statistiche descrittive e visualizzazioni comparative.
+
+**Strumenti:** R, RStudio, dplyr, ggplot2, ggimage.
+
+**[Visualizza il progetto](Football%20Analytics/)**
+
 ---
 
 ## Formazione
