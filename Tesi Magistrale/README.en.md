@@ -1,4 +1,4 @@
-🇮🇹 [Leggi questo README in Italiano](README.it.md)
+🇮🇹 [Leggi in Italiano](README.it.md)
 
 # Determinants of Renewable Energy Consumption in the European Union
 
