@@ -1,4 +1,4 @@
-🇮🇹 [Leggi in Italiano](READMEit.md)
+🇮🇹 [Leggi in Italiano](README.md)
 
 # Set-Piece Analysis in Serie A and European Leagues
 
