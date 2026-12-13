@@ -1,3 +1,5 @@
+🇮🇹 [Leggi in Italiano](READMEit.md)
+
 # Football Passing Network Analysis
 
 ## Project Overview
@@ -56,18 +58,6 @@ The analysis was conducted using R and involved the following steps:
 - Exploratory Data Analysis (EDA)
 - Network Analysis
 - Data Visualization
-
-## Limitations
-
-The analysis focuses on the starting XI and uses aggregated
-full-match passing data.
-
-Player positions represent the nominal formation rather than
-actual average positions derived from tracking data.
-
-Consequently, the network provides a descriptive representation
-of passing relationships rather than a complete reconstruction
-of the team's tactical behaviour.
 
 ## Author
 
