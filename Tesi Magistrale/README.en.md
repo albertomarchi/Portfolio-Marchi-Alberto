@@ -186,10 +186,6 @@ Geographic distribution of energy dependence, measured as the percentage of ener
 
 ![EU Energy Dependence](figures/02_mappa_dipendenza_energetica.png)
 
-### R&D Expenditure: Pre- and Post-Shock Comparison
-
-Distribution of R&D expenditure across the pre- and post-shock periods.
-
 ### Geographic Distribution of R&D Expenditure
 
 Cross-country comparison of R&D expenditure across European Union member states.
